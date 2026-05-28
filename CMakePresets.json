@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "msys2-ucrt",
+      "displayName": "MSYS2 UCRT OpenCV",
+      "generator": "MinGW Makefiles",
+      "binaryDir": "${sourceDir}/build-ucrt",
+      "cacheVariables": {
+        "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe",
+        "CMAKE_MAKE_PROGRAM": "C:/Qt/Qt5.14.2/Tools/mingw730_64/bin/mingw32-make.exe"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "msys2-ucrt",
+      "configurePreset": "msys2-ucrt"
+    }
+  ]
+}
